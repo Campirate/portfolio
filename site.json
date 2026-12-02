@@ -1,0 +1,105 @@
+{
+  "site_url": "",
+  "name": "Aliasgar Campwala",
+  "role": "Industrial Designer & Model Maker",
+  "location": "Aurora, Ontario, Canada",
+  "email": "hidayalabs@gmail.com",
+  "resume": "",
+  "linkedin": "https://www.linkedin.com/in/aliasgar-campwala-510b031b0/",
+  "instagram": "https://www.instagram.com/aliasgerzc/",
+  "description": "Industrial design portfolio of Aliasgar Campwala: product design, prototyping and model making in Ontario, Canada.",
+  "hero_title": "I design useful products, then build them with my own hands.",
+  "hero_text": "Industrial designer, maker and model maker based in Aurora, Ontario. I start with the person using the product, keep it simple, and prove ideas with physical models — from foam and steel to production-ready 3D models.",
+  "about": [
+    "Tinkering has always been my passion. Taking things apart — and working out how to build them better — made me inquisitive, and that curiosity now drives how I design functional products.",
+    "I studied Industrial Design at Sheridan College (Faculty of Animation, Arts & Design), where I learned to pair design thinking with hands-on making: hand modelling, the lathe, bandsaw and disc sander in the shop, and 3D modelling and rendering on screen.",
+    "I'm always looking to learn new things, techniques and methods. If you're working on a product that needs a designer who can also build it, I'd love to hear from you."
+  ],
+  "capabilities": [
+    ["Research & empathy", "Understanding who uses a product, and how, before drawing anything."],
+    ["Ideation & sketching", "Exploring many directions quickly and narrowing to the simplest one."],
+    ["3D modelling & rendering", "Turning concepts into detailed digital models and presentation renders."],
+    ["Prototyping & model making", "Foam, steel and hand-finished models to test form, scale and use."],
+    ["Shop fabrication", "Lathe, bandsaw, disc sander and metalwork for real, working objects."]
+  ],
+  "projects": [
+    {
+      "slug": "prometheus-heater",
+      "title": "Prometheus Heater",
+      "tagline": "A portable heater for people experiencing homelessness — charged by hand, carried anywhere.",
+      "category": "Product",
+      "year": "2021",
+      "cover": "prometheus-hero",
+      "cover_alt": "Prometheus heater render on a teal background, showing the carry handle and heating grille",
+      "card_bg": "#bfe8e6",
+      "meta": [["Course", "Human Factors 2"], ["Instructor", "Prof. Scot Currie"], ["Team", "Aliasgar Campwala & Devya Patel"], ["Term", "Winter 2021"], ["Deliverable", "3D model & renders"]],
+      "sections": [
+        {"heading": "The problem", "body": ["People sleeping outside through Canadian winters have few safe, portable ways to stay warm. We noticed a gap in the market: almost no heating products are designed around the needs of people who are homeless."]},
+        {"heading": "The solution", "body": ["Prometheus is a rugged, hand-carried space heater that never needs a wall outlet. Its key features are a 20,000 mAh battery, a collapsible hand crank to recharge it, a USB port to charge a phone, a heating element with a temperature knob, and an ergonomic handle for carrying it."]},
+        {"heading": "What I learned", "body": ["This project taught me the importance of empathy and of understanding how the end user will actually use a product. Every feature had to justify itself to that person — and the result showed me that simplicity is key to good design."]}
+      ],
+      "gallery": [
+        {"img": "prometheus-front", "alt": "Front view of the Prometheus heater with handle and mesh grille", "wide": true},
+        {"img": "prometheus-detail-logo", "alt": "Close-up of the handle and flame logo"},
+        {"img": "prometheus-knob", "alt": "Close-up of the temperature knob"},
+        {"img": "prometheus-underside", "alt": "Underside of the heater showing the folded hand crank", "wide": true}
+      ]
+    },
+    {
+      "slug": "unwind",
+      "title": "UNwind",
+      "tagline": "A steel bowl that ships completely flat and pops up with a single press.",
+      "category": "Objects",
+      "year": "2021",
+      "cover": "unwind-hero",
+      "cover_alt": "Three UNwind steel bowls with spiral cut arms",
+      "card_bg": "#d9d2d3",
+      "meta": [["Course", "Design Mobilization"], ["Instructor", "Prof. Jamie Wolfond"], ["Term", "Fall 2021"], ["Material", "Mild steel, wax coated"]],
+      "sections": [
+        {"heading": "Concept", "body": ["UNwind is a pop-up bowl that relies on geometry and organic structural patterns. It comes flat, and pressing the middle makes its cut arms unwind into a three-dimensional bowl."]},
+        {"heading": "Structure", "body": ["The finished bowl has unique curves that meet at the centre, connecting and supporting each other — so the same pattern that lets it pack flat also gives it its strength."]}
+      ],
+      "gallery": [
+        {"img": "unwind-side", "alt": "UNwind bowls from a low side angle", "wide": true},
+        {"img": "unwind-profile", "alt": "Profile of the spiral steel arms"},
+        {"img": "unwind-centre", "alt": "Looking down into the centre of the bowl"}
+      ]
+    },
+    {
+      "slug": "kruk-opslag",
+      "title": "Kruk Opslag",
+      "tagline": "A storage stool concept pitched to the LEGO Group.",
+      "category": "Furniture",
+      "year": "",
+      "cover": "kruk-hero",
+      "cover_alt": "Render of the Kruk Opslag storage stool with a red seat and LEGO-plate drawers",
+      "card_bg": "#ffffff",
+      "meta": [["Type", "Brand pitch"], ["Brand", "The LEGO Group"], ["Presented to", "Matthew Ashton (VP of Design, The LEGO Group) & Khalil Jamal"], ["School", "Sheridan College, 2nd year Industrial Design"]],
+      "sections": [
+        {"heading": "Concept", "body": ["Kruk Opslag — \"the storage stool\" — is a seat that doubles as LEGO storage: pull-out drawers faced with building plates and a mosaic side panel that can be customised with bricks, under a soft red seat."]}
+      ],
+      "gallery": [
+        {"img": "kruk-poster", "alt": "Kruk Opslag pitch poster", "wide": true}
+      ]
+    },
+    {
+      "slug": "bumble-bee",
+      "title": "Bumble Bee",
+      "tagline": "My first studio project — a hand-shaped form study in foam.",
+      "category": "Form study",
+      "year": "2019",
+      "cover": "bumblebee-hero",
+      "cover_alt": "Yellow Bumble Bee foam model with black wheels",
+      "card_bg": "#e9e4e6",
+      "meta": [["Course", "Forms, Materials and Surfaces"], ["Instructor", "Prof. Scot Laughton"], ["Term", "Fall 2019"], ["Material", "Polystyrene foam board"]],
+      "sections": [
+        {"heading": "About the project", "body": ["The Bumble Bee was the outcome of my first design project. It introduced me to design thinking, materials and hand modelling, and to the basic machines in the shop — the lathe, bandsaw and disc sander."]}
+      ],
+      "gallery": [
+        {"img": "bumblebee-side", "alt": "Bumble Bee model from the side", "wide": true},
+        {"img": "bumblebee-detail", "alt": "Close-up of the Bumble Bee nose and wheel"},
+        {"img": "bumblebee-dark", "alt": "Bumble Bee model on a dark background"}
+      ]
+    }
+  ]
+}
