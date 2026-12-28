@@ -32,7 +32,7 @@
       "cover": "prometheus-hero",
       "cover_alt": "Prometheus heater render on a teal background, showing the carry handle and heating grille",
       "card_bg": "#bfe8e6",
-      "meta": [["Course", "Human Factors 2"], ["Instructor", "Prof. Scot Currie"], ["Team", "Aliasgar Campwala & Devya Patel"], ["Term", "Winter 2021"], ["Deliverable", "3D model & renders"]],
+      "meta": [["Project type", "Product design · Concept"], ["Year", "2021"], ["Design disciplines", "Human-centred design, ergonomics, 3D modelling & rendering"], ["Collaborator", "Devya Patel"]],
       "sections": [
         {"heading": "The problem", "body": ["People sleeping outside through Canadian winters have few safe, portable ways to stay warm. We noticed a gap in the market: almost no heating products are designed around the needs of people who are homeless."]},
         {"heading": "The solution", "body": ["Prometheus is a rugged, hand-carried space heater that never needs a wall outlet. Its key features are a 20,000 mAh battery, a collapsible hand crank to recharge it, a USB port to charge a phone, a heating element with a temperature knob, and an ergonomic handle for carrying it."]},
@@ -54,7 +54,7 @@
       "cover": "unwind-hero",
       "cover_alt": "Three UNwind steel bowls with spiral cut arms",
       "card_bg": "#d9d2d3",
-      "meta": [["Course", "Design Mobilization"], ["Instructor", "Prof. Jamie Wolfond"], ["Term", "Fall 2021"], ["Material", "Mild steel, wax coated"]],
+      "meta": [["Project type", "Object design"], ["Year", "2021"], ["Design disciplines", "Structural form, material exploration & sheet metal fabrication"], ["Material", "Mild steel, wax coated"]],
       "sections": [
         {"heading": "Concept", "body": ["UNwind is a pop-up bowl that relies on geometry and organic structural patterns. It comes flat, and pressing the middle makes its cut arms unwind into a three-dimensional bowl."]},
         {"heading": "Structure", "body": ["The finished bowl has unique curves that meet at the centre, connecting and supporting each other — so the same pattern that lets it pack flat also gives it its strength."]}
@@ -74,7 +74,7 @@
       "cover": "kruk-hero",
       "cover_alt": "Render of the Kruk Opslag storage stool with a red seat and LEGO-plate drawers",
       "card_bg": "#ffffff",
-      "meta": [["Type", "Brand pitch"], ["Brand", "The LEGO Group"], ["Presented to", "Matthew Ashton (VP of Design, The LEGO Group) & Khalil Jamal"], ["School", "Sheridan College, 2nd year Industrial Design"]],
+      "meta": [["Project type", "Furniture design · Concept"], ["Design disciplines", "Product concept, modular storage & visualisation"], ["Brand brief", "The LEGO Group"]],
       "sections": [
         {"heading": "Concept", "body": ["Kruk Opslag — \"the storage stool\" — is a seat that doubles as LEGO storage: pull-out drawers faced with building plates and a mosaic side panel that can be customised with bricks, under a soft red seat."]}
       ],
@@ -91,7 +91,7 @@
       "cover": "bumblebee-hero",
       "cover_alt": "Yellow Bumble Bee foam model with black wheels",
       "card_bg": "#e9e4e6",
-      "meta": [["Course", "Forms, Materials and Surfaces"], ["Instructor", "Prof. Scot Laughton"], ["Term", "Fall 2019"], ["Material", "Polystyrene foam board"]],
+      "meta": [["Project type", "Form study"], ["Year", "2019"], ["Design disciplines", "Form development, hand modelling & workshop fabrication"], ["Material", "Polystyrene foam board"]],
       "sections": [
         {"heading": "About the project", "body": ["The Bumble Bee was the outcome of my first design project. It introduced me to design thinking, materials and hand modelling, and to the basic machines in the shop — the lathe, bandsaw and disc sander."]}
       ],
