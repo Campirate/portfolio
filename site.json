@@ -34,9 +34,11 @@
       "card_bg": "#bfe8e6",
       "meta": [["Project type", "Product design · Concept"], ["Year", "2021"], ["Design disciplines", "Human-centred design, ergonomics, 3D modelling & rendering"], ["Collaborator", "Devya Patel"]],
       "sections": [
-        {"heading": "The problem", "body": ["People sleeping outside through Canadian winters have few safe, portable ways to stay warm. We noticed a gap in the market: almost no heating products are designed around the needs of people who are homeless."]},
-        {"heading": "The solution", "body": ["Prometheus is a rugged, hand-carried space heater that never needs a wall outlet. Its key features are a 20,000 mAh battery, a collapsible hand crank to recharge it, a USB port to charge a phone, a heating element with a temperature knob, and an ergonomic handle for carrying it."]},
-        {"heading": "What I learned", "body": ["This project taught me the importance of empathy and of understanding how the end user will actually use a product. Every feature had to justify itself to that person — and the result showed me that simplicity is key to good design."]}
+        {"heading":"Background","body":["Canadian winters can be particularly challenging for people experiencing homelessness, especially when access to sheltered spaces and reliable electricity is limited. Prometheus explores how a personal heating product could account for the realities of carrying belongings, spending time outdoors and accessing power intermittently."]},
+        {"heading":"Design challenge","body":["The brief was to balance portability, straightforward controls and access to energy in a single hand-carried product. The design needed to communicate its function clearly, with an accessible carry handle and temperature control."]},
+        {"heading":"Concept & use case","body":["The concept combines a heating element, temperature knob, proposed 20,000 mAh battery, fold-away hand crank and USB charging port. The intended scenario is personal warmth and access to small-device charging when conventional power is unavailable. The heater is conceived as a supplementary aid, not a replacement for safe shelter or appropriate cold-weather protection."]},
+        {"heading":"Design development","body":["The enclosure brings the carry handle, grille and controls into a compact, coherent form. The folding crank is positioned underneath to reduce protrusions when not in use. The 3D model and detail renders communicate the proposed arrangement, interaction points and visual identity."]},
+        {"heading":"Outcome & next steps","body":["Developed with Devya Patel, this concept demonstrates human-centred design, ergonomic consideration and product visualisation. It was presented as a 3D model and renders; heat output, hand-crank charging time, battery performance and safety would need engineering validation before real-world use."]}
       ],
       "gallery": [
         {"img": "prometheus-front", "alt": "Front view of the Prometheus heater with handle and mesh grille", "wide": true},
@@ -56,8 +58,11 @@
       "card_bg": "#d9d2d3",
       "meta": [["Project type", "Object design"], ["Year", "2021"], ["Design disciplines", "Structural form, material exploration & sheet metal fabrication"], ["Material", "Mild steel, wax coated"]],
       "sections": [
-        {"heading": "Concept", "body": ["UNwind is a pop-up bowl that relies on geometry and organic structural patterns. It comes flat, and pressing the middle makes its cut arms unwind into a three-dimensional bowl."]},
-        {"heading": "Structure", "body": ["The finished bowl has unique curves that meet at the centre, connecting and supporting each other — so the same pattern that lets it pack flat also gives it its strength."]}
+        {"heading":"Background","body":["Traditional bowls occupy their full volume even when empty, creating challenges for compact storage, packaging and transport. UNwind explores whether a familiar household object can be made from a flat sheet while still developing a distinctive three-dimensional form."]},
+        {"heading":"Design challenge","body":["The aim was to create a functional object whose geometry does more than define its appearance. A flat-cut pattern needed to transform into a bowl through a simple interaction, making the transition from two-dimensional sheet to volumetric object central to the experience."]},
+        {"heading":"Concept & use case","body":["The steel bowl is designed to be shipped flat. Pressing its centre allows the spiralling arms to open into an organic, sculptural form. It can serve as a decorative catchall for lightweight everyday objects, while the open structure makes the material and pattern visible."]},
+        {"heading":"Material & development","body":["Mild steel was selected for the sheet-based design, with a wax-coated finish. The spiral arms converge at the centre and support one another, turning a single continuous pattern into an expressive structure. The project explores the relationship between cutting geometry, forming and material behaviour."]},
+        {"heading":"Outcome","body":["The resulting object connects form, manufacturing and user interaction. It demonstrates how a two-dimensional pattern can create volume while reducing the need for a conventional bulky starting form. The physical photographs communicate the surface finish, profile and central structure."]}
       ],
       "gallery": [
         {"img": "unwind-side", "alt": "UNwind bowls from a low side angle", "wide": true},
@@ -76,7 +81,11 @@
       "card_bg": "#ffffff",
       "meta": [["Project type", "Furniture design · Concept"], ["Design disciplines", "Product concept, modular storage & visualisation"], ["Brand brief", "The LEGO Group"]],
       "sections": [
-        {"heading": "Concept", "body": ["Kruk Opslag — \"the storage stool\" — is a seat that doubles as LEGO storage: pull-out drawers faced with building plates and a mosaic side panel that can be customised with bricks, under a soft red seat."]}
+        {"heading":"Background","body":["Play spaces often combine several activities in a limited area. Building toys need accessible storage, a surface for play and a place to sit, while loose pieces can be difficult to organise. Kruk Opslag explores how furniture could make those activities work together."]},
+        {"heading":"Design challenge","body":["The design was developed as a furniture concept pitched to the LEGO Group. The aim was to integrate practical storage into a recognisable, playful piece of furniture without treating storage as an afterthought."]},
+        {"heading":"Concept & use case","body":["Kruk Opslag (the storage stool) combines a soft red seat with pull-out drawers and brick-compatible surfaces. A child could sit, retrieve building pieces and personalise the drawer fronts or mosaic side panel using bricks. When play ends, the drawers provide a dedicated place for the pieces."]},
+        {"heading":"Design development","body":["The block-like silhouette and modular compartments reflect the visual language of construction toys. Building plates on the drawer fronts and side panel extend play into the furniture itself, while the seat adds a distinct everyday function. The render and pitch poster communicate the concept and its intended interaction."]},
+        {"heading":"Outcome","body":["This furniture concept demonstrates product ideation, storage planning, brand-sensitive design and visual storytelling. It was presented as a design pitch, not a commercially released LEGO product; dimensions, load capacity and child-safety requirements would need to be resolved before manufacture."]}
       ],
       "gallery": [
         {"img": "kruk-poster", "alt": "Kruk Opslag pitch poster", "wide": true}
@@ -93,7 +102,11 @@
       "card_bg": "#e9e4e6",
       "meta": [["Project type", "Form study"], ["Year", "2019"], ["Design disciplines", "Form development, hand modelling & workshop fabrication"], ["Material", "Polystyrene foam board"]],
       "sections": [
-        {"heading": "About the project", "body": ["The Bumble Bee was the outcome of my first design project. It introduced me to design thinking, materials and hand modelling, and to the basic machines in the shop — the lathe, bandsaw and disc sander."]}
+        {"heading":"Background","body":["Bumble Bee is an early industrial design form study exploring how a recognisable character can emerge from a simple volume. Rather than beginning with complex mechanisms, the exercise focuses on proportion, silhouette, surface transitions and the tactile process of making."]},
+        {"heading":"Design challenge","body":["The aim was to translate a visual idea into a coherent three-dimensional object using workshop techniques. The form needed to read clearly from multiple angles while balancing its rounded body, contrasting wheels and bold yellow finish."]},
+        {"heading":"Concept & use case","body":["The outcome is a physical study model rather than a functional vehicle. It explores the visual language of a playful, compact wheeled object and provides a way to evaluate its proportions and personality through direct observation."]},
+        {"heading":"Making & materials","body":["The model was hand-shaped from polystyrene foam board, introducing material exploration and manual model making. The work involved learning basic workshop equipment including the lathe, bandsaw and disc sander. The finished model uses contrasting yellow and black surfaces to emphasise its overall form and details."]},
+        {"heading":"Outcome","body":["This project established a foundation in translating design intent into a physical model. It highlights the value of hands-on iteration, working with material and evaluating an object in three dimensions rather than relying solely on drawings."]}
       ],
       "gallery": [
         {"img": "bumblebee-side", "alt": "Bumble Bee model from the side", "wide": true},
